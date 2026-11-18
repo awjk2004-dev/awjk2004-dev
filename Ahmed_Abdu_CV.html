@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ahmed Abdu - AI Augmented Full-Stack Engineer - CV</title>
+<style>
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    background: #0D1117;
+    font-family: 'Helvetica Neue', Arial, 'Segoe UI', sans-serif;
+    color: #C9D1D9;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    width: 100%;
+    min-height: 100%;
+    background: #0D1117;
+    margin: 0 auto;
+    overflow: visible;
+  }
+
+  /* ===== Header ===== */
+  .header {
+    background: #141B24;
+    padding: 7mm 12mm 5mm 12mm;
+    border-bottom: 2px solid #00E5FF;
+  }
+  .header h1 {
+    font-size: 21pt;
+    color: #FFFFFF;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+  }
+  .header h2 {
+    font-size: 11pt;
+    color: #00E5FF;
+    font-weight: 400;
+    margin-top: 1.2mm;
+    letter-spacing: 0.3px;
+  }
+
+  /* ===== Columns (table layout for max PDF-renderer compatibility) ===== */
+  .columns {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .columns td {
+    vertical-align: top;
+    padding: 0;
+  }
+  .col-left {
+    width: 68mm;
+    background: #11161D;
+    padding: 6mm 7mm 6mm 12mm;
+    border-right: 1px solid #22292F;
+  }
+  .col-right {
+    width: 130mm;
+    padding: 6mm 12mm 6mm 8mm;
+  }
+
+  /* ===== Section headings ===== */
+  .section { margin-bottom: 4.5mm; }
+  .section-title {
+    font-size: 10.5pt;
+    color: #00E5FF;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-weight: 700;
+    border-bottom: 1px solid #263140;
+    padding-bottom: 1mm;
+    margin-bottom: 2.2mm;
+  }
+
+  /* ===== Left column content ===== */
+  .contact-item {
+    font-size: 9pt;
+    color: #C9D1D9;
+    margin-bottom: 1.8mm;
+    line-height: 1.3;
+    word-break: break-all;
+  }
+  .contact-label {
+    display: block;
+    font-size: 7.5pt;
+    color: #7D8A98;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.3mm;
+  }
+
+  .skill-group { margin-bottom: 2.6mm; }
+  .skill-group-title {
+    font-size: 8.8pt;
+    color: #E6EDF3;
+    font-weight: 700;
+    margin-bottom: 1.5mm;
+  }
+  .skill-tags {
+    line-height: 1.7;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 7.8pt;
+    color: #B8E8F4;
+    background: #16222C;
+    border: 1px solid #1F3A47;
+    border-radius: 3px;
+    padding: 1.1mm 2.2mm;
+    margin: 0 1mm 1mm 0;
+  }
+
+  .edu-item { margin-bottom: 2mm; }
+  .edu-degree { font-size: 9.3pt; color: #E6EDF3; font-weight: 700; line-height: 1.35; }
+  .edu-school { font-size: 8.8pt; color: #9FB0BF; margin-top: 0.8mm; }
+  .edu-date { font-size: 8pt; color: #00E5FF; margin-top: 0.8mm; }
+
+  .lang-item {
+    font-size: 8.8pt;
+    color: #C9D1D9;
+    margin-bottom: 2mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .lang-name { color: #E6EDF3; font-weight: 700; }
+  .lang-level { color: #7D8A98; }
+
+  /* ===== Right column content ===== */
+  .summary-text {
+    font-size: 9pt;
+    line-height: 1.45;
+    color: #C9D1D9;
+    text-align: justify;
+  }
+
+  .exp-item { margin-bottom: 3mm; }
+  .exp-header {
+    display: block;
+  }
+  .exp-title {
+    font-size: 10pt;
+    color: #E6EDF3;
+    font-weight: 700;
+  }
+  .exp-meta {
+    font-size: 8.5pt;
+    color: #00E5FF;
+    margin-top: 0.5mm;
+    margin-bottom: 1.2mm;
+  }
+  .exp-list {
+    margin-left: 4mm;
+    font-size: 8.6pt;
+    line-height: 1.4;
+    color: #C9D1D9;
+  }
+  .exp-list li { margin-bottom: 0.8mm; }
+
+  .project-item {
+    margin-bottom: 3mm;
+    padding-bottom: 2.8mm;
+    border-bottom: 1px solid #1C2530;
+  }
+  .project-item:last-child { border-bottom: none; }
+  .project-title-row {
+    display: block;
+    margin-bottom: 0.8mm;
+  }
+  .project-title {
+    font-size: 10.3pt;
+    color: #FFFFFF;
+    font-weight: 700;
+  }
+  .project-star {
+    display: inline-block;
+    font-size: 7pt;
+    color: #0D1117;
+    background: #00E5FF;
+    border-radius: 3px;
+    padding: 0.6mm 1.8mm;
+    margin-left: 2mm;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    vertical-align: middle;
+  }
+  .project-stack {
+    font-size: 8pt;
+    color: #7FB8C4;
+    margin-bottom: 1.3mm;
+    font-style: normal;
+  }
+  .project-list {
+    margin-left: 4mm;
+    font-size: 8.6pt;
+    line-height: 1.4;
+    color: #C9D1D9;
+  }
+  .project-list li { margin-bottom: 0.8mm; }
+  .project-list b { color: #E6EDF3; }
+
+  a { color: #00E5FF; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Ahmed Abdu</h1>
+    <h2>AI Augmented Full-Stack Engineer</h2>
+  </div>
+
+  <table class="columns">
+    <tr>
+      <!-- ================= LEFT COLUMN ================= -->
+      <td class="col-left">
+
+        <div class="section">
+          <div class="section-title">Contact</div>
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            awjk2004@gmail.com
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Phone / WhatsApp</span>
+            +249 128407328
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">GitHub</span>
+            github.com/awjk2004-dev
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">LinkedIn</span>
+            linkedin.com/in/ahmed-abdu-1a84a1359
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Technical Skills</div>
+
+          <div class="skill-group">
+            <div class="skill-group-title">AI &amp; Voice</div>
+            <div class="skill-tags">
+              <span class="tag">LLM (Groq / Llama 3)</span>
+              <span class="tag">Whisper STT</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">Context Engineering</span>
+              <span class="tag">RAG Basics</span>
+              <span class="tag">AI Fallback Routing</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-title">Backend</div>
+            <div class="skill-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">SQLAlchemy</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Redis</span>
+              <span class="tag">JWT</span>
+              <span class="tag">SlowAPI</span>
+              <span class="tag">Pytest</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-title">Frontend &amp; Mobile</div>
+            <div class="skill-tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Provider / Riverpod</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-title">DevOps &amp; Tools</div>
+            <div class="skill-tags">
+              <span class="tag">Docker</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Ubuntu</span>
+              <span class="tag">Bash</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Education</div>
+          <div class="edu-item">
+            <div class="edu-degree">Diploma in Information Technology</div>
+            <div class="edu-school">University of Kassala</div>
+            <div class="edu-date">2023 &ndash; 2024 (Graduated August 2024)</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Languages</div>
+          <div class="lang-item">
+            <span class="lang-name">Arabic</span>
+            <span class="lang-level">Native</span>
+          </div>
+          <div class="lang-item">
+            <span class="lang-name">English</span>
+            <span class="lang-level">Intermediate</span>
+          </div>
+        </div>
+
+      </td>
+
+      <!-- ================= RIGHT COLUMN ================= -->
+      <td class="col-right">
+
+        <div class="section">
+          <div class="section-title">Summary</div>
+          <p class="summary-text">
+            AI Augmented Full-Stack Engineer and recent IT graduate specializing in building
+            end-to-end, production-style applications with Flutter, FastAPI, and PostgreSQL.
+            Skilled at integrating modern AI capabilities &mdash; including LLM-powered automation,
+            speech-to-text pipelines, and prompt/context engineering &mdash; into practical,
+            real-world products. Proven ability to independently design, develop, and deploy
+            complete systems, from gamified productivity platforms to voice-driven data
+            assistants, with a strong focus on clean architecture, async performance, and
+            user-centered design.
+          </p>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Experience</div>
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-title">Freelance Full-Stack Developer</span>
+            </div>
+            <div class="exp-meta">2023 &ndash; Present | Remote</div>
+            <ul class="exp-list">
+              <li>Designed and delivered complete graduation projects for university students, translating academic requirements into fully functional web and mobile applications under fixed deadlines.</li>
+              <li>Built and shipped personal full-stack applications end-to-end &mdash; covering backend APIs, database architecture, and mobile/web front ends &mdash; to develop and demonstrate production-level engineering skills.</li>
+              <li>Managed the full project lifecycle independently: requirements gathering, technical architecture, development, testing, and client communication.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Key Projects</div>
+
+          <div class="project-item">
+            <div class="project-title-row">
+              <span class="project-title">ShadowDev</span>
+              <span class="project-star">FLAGSHIP PROJECT</span>
+            </div>
+            <div class="project-stack">Flutter (Provider, Dio) &middot; FastAPI (Async SQLAlchemy, JWT) &middot; PostgreSQL (Neon)</div>
+            <ul class="project-list">
+              <li><b>Situation/Task:</b> Set out to design a gamified, RPG-style self-development system to help users track and improve personal growth across multiple life dimensions.</li>
+              <li><b>Action:</b> Architected a fully asynchronous FastAPI backend with JWT-secured authentication and an async SQLAlchemy data layer connected to a managed PostgreSQL (Neon) database; built a cross-platform Flutter client using Provider for state management and Dio for API communication.</li>
+              <li><b>Action:</b> Engineered an XP and ranking system alongside a six-dimension tracking radar, giving users real-time visual feedback on personal progress across distinct skill categories.</li>
+              <li><b>Result:</b> Delivered a fully functional, production-style gamification platform that demonstrates end-to-end mobile and backend engineering, from secure authentication to real-time progress visualization.</li>
+            </ul>
+          </div>
+
+          <div class="project-item">
+            <div class="project-title-row">
+              <span class="project-title">AI Meeting Assistant</span>
+            </div>
+            <div class="project-stack">Flutter &middot; FastAPI &middot; Groq Whisper (STT) &middot; Llama 3 (LLM) &middot; Neon DB</div>
+            <ul class="project-list">
+              <li><b>Situation/Task:</b> Identified the need for a tool that converts raw spoken meeting content into structured, actionable records automatically.</li>
+              <li><b>Action:</b> Built a voice-to-data pipeline using Groq Whisper for high-speed speech-to-text transcription, then processed transcripts through Llama 3 to extract structured summaries and action items as clean JSON output.</li>
+              <li><b>Action:</b> Developed a FastAPI backend to orchestrate the AI pipeline and a Flutter front end for audio capture and result display, with Neon DB handling persistent storage of meeting records.</li>
+              <li><b>Result:</b> Produced a working AI-driven assistant that reliably transforms unstructured audio into organized, structured data, cutting manual note-taking effort.</li>
+            </ul>
+          </div>
+
+          <div class="project-item">
+            <div class="project-title-row">
+              <span class="project-title">Shariyan</span>
+            </div>
+            <div class="project-stack">PHP (Frontend) &middot; FastAPI (Backend) &middot; Chart.js &middot; Offline-First Architecture</div>
+            <ul class="project-list">
+              <li><b>Situation/Task:</b> Addressed the lack of a centralized, accessible platform for coordinating blood donations within Sudan.</li>
+              <li><b>Action:</b> Developed a digital blood donation platform with a PHP front end and a FastAPI backend, enabling donor registration, request matching, and record management.</li>
+              <li><b>Action:</b> Implemented an Admin Dashboard with Chart.js data visualizations for monitoring donation activity, and engineered offline-first support to maintain core functionality during unstable network conditions.</li>
+              <li><b>Result:</b> Delivered a resilient, socially impactful platform designed to function reliably in low-connectivity environments, directly supporting blood donation coordination efforts.</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </td>
+    </tr>
+  </table>
+
+</div>
+</body>
+</html>
