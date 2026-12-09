@@ -24,9 +24,9 @@
         :root {
             --bg-color: #0a0f1a;
             --text-color: #e2e8f0;
-            --primary-color: #00e5ff;
-            --secondary-color: #1e293b;
-            --card-bg: #111827;
+            --primary-color: #A8B89A;
+            --secondary-color: #383E33;
+            --card-bg: #171B14;
             --font-main: 'Inter', sans-serif;
             --font-code: 'Fira Code', monospace;
         }
@@ -57,7 +57,7 @@
             background: rgba(10, 15, 26, 0.9);
             backdrop-filter: blur(10px);
             z-index: 1000;
-            border-bottom: 1px solid rgba(0, 229, 255, 0.1);
+            border-bottom: 1px solid rgba(168, 184, 154, 0.1);
         }
 
         .logo {
@@ -133,7 +133,7 @@
         .btn:hover {
             background-color: var(--primary-color);
             color: var(--bg-color);
-            box-shadow: 0 0 15px rgba(0, 229, 255, 0.5);
+            box-shadow: 0 0 15px rgba(168, 184, 154, 0.5);
         }
 
         /* --- حاوية الـ 3D --- */
@@ -215,7 +215,7 @@
             color: var(--primary-color);
             margin-bottom: 10px;
             display: inline-block;
-            background: rgba(0, 229, 255, 0.1);
+            background: rgba(168, 184, 154, 0.1);
             padding: 4px 10px;
             border-radius: 4px;
         }
@@ -286,7 +286,7 @@
         .skill-card:hover {
             transform: translateY(-5px);
             border-color: var(--primary-color);
-            background: rgba(0, 229, 255, 0.05);
+            background: rgba(168, 184, 154, 0.05);
         }
 
         .skill-card i, .skill-card svg {
@@ -342,7 +342,7 @@
             border-color: var(--primary-color);
             color: var(--primary-color);
             transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0, 229, 255, 0.1);
+            box-shadow: 0 5px 15px rgba(168, 184, 154, 0.1);
         }
 
         .social-btn i { font-size: 1.3rem; }
@@ -459,7 +459,7 @@
             <div class="skill-category">
                 <h3 class="category-title">AI & Integration</h3>
                 <div class="skills-grid">
-                    <div class="skill-card"><i class="ph ph-brain" style="color: #00E5FF;"></i><span>Gemini API</span></div>
+                    <div class="skill-card"><i class="ph ph-brain" style="color: #A8B89A;"></i><span>Gemini API</span></div>
                     <div class="skill-card"><i class="ph ph-plug" style="color: #FF6B6B;"></i><span>LLM Integration</span></div>
                     <div class="skill-card"><i class="ph ph-terminal-window" style="color: #F7DF1E;"></i><span>Prompt Eng.</span></div>
                     <div class="skill-card"><i class="ph ph-tree-structure" style="color: #4CAF50;"></i><span>Context Eng.</span></div>
@@ -481,7 +481,7 @@
                     <!-- SQLAlchemy -->
                     <div class="skill-card"><i class="ph ph-database" style="color: #F05032;"></i><span>SQLAlchemy</span></div>
                     <!-- JWT -->
-                    <div class="skill-card"><i class="ph ph-shield-check" style="color: #00E5FF;"></i><span>JWT Auth</span></div>
+                    <div class="skill-card"><i class="ph ph-shield-check" style="color: #A8B89A;"></i><span>JWT Auth</span></div>
                     <!-- Rate Limiting -->
                     <div class="skill-card"><i class="ph ph-gauge" style="color: #FF5722;"></i><span>SlowAPI</span></div>
                     <!-- Pytest -->
@@ -557,7 +557,7 @@
 
         const geometry = new THREE.IcosahedronGeometry(2.5, 1);
         const material = new THREE.MeshBasicMaterial({ 
-            color: 0x00e5ff, 
+            color: 0xA8B89A, 
             wireframe: true,
             transparent: true,
             opacity: 0.5
@@ -638,7 +638,7 @@
                                 body { margin: 0; min-height: 100vh; display: grid; place-items: center;
                                     background: #0a0f1a; color: #e2e8f0; font-family: sans-serif; text-align: center; }
                                 .loader { width: 42px; height: 42px; margin: 0 auto 18px; border: 4px solid #1e293b;
-                                    border-top-color: #00e5ff; border-radius: 50%; animation: spin 1s linear infinite; }
+                                    border-top-color: #A8B89A; border-radius: 50%; animation: spin 1s linear infinite; }
                                 @keyframes spin { to { transform: rotate(360deg); } }
                             </style>
                         </head>
