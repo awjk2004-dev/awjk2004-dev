@@ -5,7 +5,7 @@
 I build backend systems and AI-powered products from Sudan 🇸🇩. I learn by building real things, deploying them myself, and fixing what breaks along the way.
 
 - 🔭 Currently building a **local RAG system** — ask questions about a PDF and get answers from the document itself, running on local models with no API costs.
-- 🌱 Focused on **backend fundamentals and Applied AI**: FastAPI, PostgreSQL, Gemini API, local LLMs, and embeddings.
+- 🌱 Focused on **backend fundamentals and Applied AI**: FastAPI, PostgreSQL, LLM API integration (Gemini in production, same pattern works with any provider), local LLMs, and embeddings.
 - 🎓 Diploma in Information Technology, University of Kassala (2023–2026). Built 9 paid graduation projects for fellow students.
 - 🛠️ My Tech Stack: **Python | FastAPI | PostgreSQL | PHP | MySQL | Flutter | Linux | Git**
 
