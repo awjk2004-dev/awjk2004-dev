@@ -4,14 +4,16 @@
 
 I build backend systems and AI-powered products from Sudan 🇸🇩. I learn by building real things, deploying them myself, and fixing what breaks along the way.
 
-- 🔭 Currently building a **local RAG system** — ask questions about a PDF and get answers from the document itself, running on local models with no API costs.
+- 🔭 Built a **local PDF RAG system** — ask questions about a PDF and get grounded answers with page citations, running fully offline on local models with no API costs.
 - 🌱 Focused on **backend fundamentals and Applied AI**: FastAPI, PostgreSQL, LLM API integration (Gemini in production, same pattern works with any provider), local LLMs, and embeddings.
-- 🎓 Diploma in Information Technology, University of Kassala (2023–2026). Built 9 paid graduation projects for fellow students.
+- 🎓 Diploma in Information Technology, University of Kassala (2023–2026). Built 9 freelance software projects for clients, including management systems with authentication, databases and reports.
 - 🛠️ My Tech Stack: **Python | FastAPI | PostgreSQL | PHP | MySQL | Flutter | Linux | Git**
 
 ---
 
 ### Featured Projects
+
+- **[Local PDF RAG](https://github.com/awjk2004-dev/local-pdf-rag)** — Upload a PDF, ask questions, get grounded answers with page citations. FastAPI + PyMuPDF + local embeddings (Ollama) + SQLite chat history, fully offline, 97 tests passing.
 
 - **[Ecommerce AI Store](http://ecommerce-ai-store.x10.mx/ecommerce_ai/public/)** — A live Arabic e-commerce store (PHP + MySQL) with Gemini AI integration that improves product descriptions, analyses review sentiment, and suggests search keywords.
   - **Live Demo:** [Open the store](http://ecommerce-ai-store.x10.mx/ecommerce_ai/public/)
@@ -36,7 +38,7 @@ I build backend systems and AI-powered products from Sudan 🇸🇩. I learn by 
 ### Portfolio & CV
 
 - **[Portfolio Website](https://awjk2004-dev.github.io/awjk2004-dev/)**
-- **[Download My CV](https://raw.githubusercontent.com/awjk2004-dev/awjk2004-dev/main/Ahmed_Abdu_CV.pdf)**
+- **[Download My CV](https://raw.githubusercontent.com/awjk2004-dev/awjk2004-dev/main/ahmed-abdu-cv%20(2).pdf)**
 
 ### 🛠️ Tech Stack & Tools:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
